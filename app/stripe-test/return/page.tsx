@@ -1,0 +1,1 @@
+export default function ReturnPage(){return <main><h1>Returned from test checkout</h1><p>This page does not verify payment. Check the session in your Stripe sandbox dashboard. No order has been fulfilled.</p><a href="/stripe-test">Back to sandbox</a></main>}
